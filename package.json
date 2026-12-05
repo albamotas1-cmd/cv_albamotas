@@ -1,0 +1,18 @@
+{
+  "name": "alba-motas-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio y CV digital de Alba Motas Ventura. Sitio estático listo para GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "start": "node scripts/serve.mjs",
+    "preview": "npm run build && npm run check && node scripts/serve.mjs dist",
+    "clean": "node scripts/clean.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
